@@ -6,6 +6,7 @@ import Contact from './components/Contact/Contact';
 import Villas from './components/Villa/Villas';
 import SingleVilla from './components/Villa/SingleVilla';
 import TermsAndConditions from './components/TermsAndConditions/TermsAndConditions';
+import ButtonDemo from './components/Button/ButtonDemo';
 import Navbar from './components/Navbar/Navbar';
 import Footer from './components/Footer/Footer';
 import './App.css'
@@ -22,6 +23,7 @@ const App = () => {
           <Route path='/termsandconditions' element={<TermsAndConditions/>}/>
           <Route path='/villas' element={<Villas/>}/>
           <Route path='/villa/:id' element={<SingleVilla/>}/>
+          <Route path='/button-demo' element={<ButtonDemo/>}/>
         </Routes>
         <Footer/>
       </Router>

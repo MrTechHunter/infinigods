@@ -1,0 +1,116 @@
+.button-demo {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 100px 20px 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.button-demo__container {
+  max-width: 900px;
+  width: 100%;
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.button-demo h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+}
+
+.button-demo__subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+.button-demo__section {
+  margin-bottom: 40px;
+  padding: 25px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #667eea;
+}
+
+.button-demo__section h2 {
+  color: #333;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  text-align: start;
+}
+
+.button-demo__section p {
+  color: #666;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+.button-demo__group {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.button-demo__styled {
+  background: #5b656f !important;
+  color: #ffffff !important;
+  padding: 12px 24px !important;
+  border: none !important;
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button-demo__styled:hover:not(:disabled) {
+  background: #4a5259 !important;
+}
+
+.button-demo__features {
+  background: #e8f5e9;
+  padding: 25px;
+  border-radius: 10px;
+  border-left: 4px solid #4caf50;
+  margin-top: 30px;
+}
+
+.button-demo__features h2 {
+  color: #2e7d32;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.button-demo__features ul {
+  list-style: none;
+  padding: 0;
+}
+
+.button-demo__features li {
+  color: #333;
+  padding: 8px 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .button-demo__container {
+    padding: 20px;
+  }
+
+  .button-demo h1 {
+    font-size: 2rem;
+  }
+
+  .button-demo__section {
+    padding: 15px;
+  }
+
+  .button-demo__group {
+    flex-direction: column;
+  }
+}
+
